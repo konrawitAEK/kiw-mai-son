@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>การ์ดสัมภาษณ์ร้าน — คิวไม่ซ้อน</title>
+<style>
+  :root { --ink:#1a1a1a; --mut:#666; --line:#e3e3e3; --hi:#0a7d5a; --warn:#b4531a; --bg:#faf9f7; }
+  * { box-sizing:border-box; -webkit-text-size-adjust:100%; }
+  body { margin:0; font-family:-apple-system,"Segoe UI","Noto Sans Thai",sans-serif;
+         background:var(--bg); color:var(--ink); line-height:1.5; padding:16px 14px 60px; }
+  .wrap { max-width:560px; margin:0 auto; }
+  h1 { font-size:19px; margin:0 0 2px; }
+  .sub { color:var(--mut); font-size:13px; margin:0 0 14px; }
+  .rule { background:#fff6ef; border:1px solid #f0d8c4; color:var(--warn);
+          border-radius:10px; padding:10px 12px; font-size:13px; margin-bottom:16px; }
+  .rule b { color:var(--warn); }
+  section { background:#fff; border:1px solid var(--line); border-radius:12px;
+            margin-bottom:12px; overflow:hidden; }
+  .head { padding:11px 14px; font-weight:700; font-size:14px; letter-spacing:.3px;
+          background:#f5f3f0; border-bottom:1px solid var(--line);
+          display:flex; justify-content:space-between; align-items:center; cursor:pointer; }
+  .head .tag { font-size:11px; font-weight:600; color:#fff; background:var(--ink);
+               padding:2px 8px; border-radius:20px; }
+  .B .head .tag { background:var(--hi); }
+  ol { margin:0; padding:10px 14px 14px 32px; }
+  li { margin:9px 0; font-size:15.5px; }
+  li .hint { display:block; color:var(--mut); font-size:12.5px; margin-top:1px; }
+  .star { color:var(--hi); font-weight:700; }
+  .demo { background:#eef7f3; border-left:3px solid var(--hi); padding:8px 12px;
+          margin:0 14px 10px; border-radius:6px; font-size:13px; color:#215e4b; }
+  .go { text-align:center; background:var(--ink); color:#fff; border-radius:12px;
+        padding:14px; font-size:15px; margin-top:4px; }
+  .go b { color:#7ee6bd; }
+  .score { display:flex; gap:8px; justify-content:center; margin-top:10px; flex-wrap:wrap; }
+  .chip { border:1px dashed #fff6; border-radius:20px; padding:4px 14px; font-size:13px; }
+  @media print {
+    body { background:#fff; padding:0; font-size:12px; }
+    section, .rule, .go { break-inside:avoid; }
+    .head { cursor:auto; }
+    details { } details > *:not(summary){ display:block !important; }
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <h1>การ์ดสัมภาษณ์ร้าน · คิวไม่ซ้อน</h1>
+  <p class="sub">ร้านผม / เล็บ / ต่อขนตา / บาร์เบอร์ · 1–4 ช่าง</p>
+
+  <div class="rule">
+    ฟัง <b>80%</b> พูด 20% · อย่าถามนำ ให้ถาม<b>เหตุการณ์จริง</b> ("ครั้งล่าสุดเมื่อไร") · โชว์เดโม<b>ท้ายสุด</b>
+  </div>
+
+  <section class="A">
+    <div class="head">A · สภาพร้านตอนนี้ <span class="tag">อุ่นเครื่อง</span></div>
+    <ol>
+      <li>มีช่างกี่คน? วันนึงกี่คิว?</li>
+      <li>ตอนนี้ <b>รับจองยังไง?</b><span class="hint">จดสมุด / แชทไลน์ / โทร / walk-in</span></li>
+      <li>ใครเป็นคนจัดคิว?</li>
+    </ol>
+  </section>
+
+  <section class="B">
+    <div class="head">B · ความเจ็บจริง <span class="tag">หัวใจ</span></div>
+    <ol>
+      <li><span class="star">★</span> <b>คิวซ้อนครั้งล่าสุดเมื่อไร?</b> เกิดอะไรขึ้น?</li>
+      <li><span class="star">★</span> เดือนที่แล้ว <b>ลูกค้าเบี้ยวนัดกี่คน?</b> ล่าสุดเมื่อไร?</li>
+      <li>เวลาเกิดเรื่องนี้ <b>เสียอะไรบ้าง?</b><span class="hint">เวลา / รายได้ช่องนั้น / ลูกค้าโมโห</span></li>
+      <li>ตอนนี้ <b>แก้ยังไง?</b><span class="hint">โทรเตือน / มัดจำ / ปล่อยเลย</span></li>
+      <li>อยากให้เรื่องไหนหายไปมากสุด?</li>
+    </ol>
+  </section>
+
+  <section class="C">
+    <div class="head">C · เคยลองแก้ไหม <span class="tag">คู่แข่ง</span></div>
+    <ol>
+      <li>เคยลองแอป/ระบบจองคิวไหม? ตัวไหน?</li>
+      <li>เคย → <b>ทำไมเลิก?</b> / ไม่เคย → <b>ทำไมไม่ลอง?</b><span class="hint">แพง / ยุ่งยาก / ลูกค้าไม่ใช้ / ตั้งค่าไม่เป็น</span></li>
+    </ol>
+  </section>
+
+  <section class="D">
+    <div class="head">D · ยอมจ่ายแค่ไหน <span class="tag">หลังโชว์เดโม</span></div>
+    <div class="demo">โชว์: ลูกค้าจองในไลน์ร้านเอง → กันคิวซ้อนอัตโนมัติ → เตือนก่อนนัด → (ออปชัน) มัดจำพร้อมเพย์เข้าร้านตรง</div>
+    <ol>
+      <li><b>จะลองใช้ไหม?</b> อะไรทำให้ลังเล?</li>
+      <li><b>จ่ายเดือนละเท่าไรถึงคุ้ม?</b><span class="hint">ให้ตอบเองก่อน → ค่อยเสนอ 199/เดือน ดูสีหน้า</span></li>
+      <li>ลองฟรี 30 วัน + ช่วยติดตั้งให้ สนใจเป็นร้านนำร่องไหม? <b>(เก็บเบอร์/ไลน์)</b></li>
+    </ol>
+  </section>
+
+  <div class="go">
+    เกณฑ์ผ่าน: <b>≥ 3 จาก 5 ร้าน</b> มีคิวซ้อน <b>หรือ</b> เบี้ยวนัด "จริง"
+    <div class="score">
+      <span class="chip">ร้าน 1 ▢</span><span class="chip">2 ▢</span><span class="chip">3 ▢</span><span class="chip">4 ▢</span><span class="chip">5 ▢</span>
+    </div>
+  </div>
+</div>
+</body>
+</html>
